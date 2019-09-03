@@ -1,0 +1,4 @@
+![](https://i.ytimg.com/vi/1xwCwbKrZQc/hqdefault.jpg)
+
+
+## In new era of technology, people want something new in their life. They want every single thing they look in front of their life look sophisticated. People want something that can improve their lifestyle and help them to do their job by using the robot or machine. That is why development of machine and robot is now becomes quite popular and faster in marketing. So to help and give benefit to humankind the DESIGN AND DEVELOPMENT OF BOARD CLEANING SYSTEM is an alternative machine that can help lecturer, teacher and student to keep their board clean by using this machine.
