@@ -1,4 +1,4 @@
-# COMPONENTS---------MATERIAL
+# COMPONENTS-----MATERIAL
 ## 1) BOARD------------------WOODEN
 ## 2) RACK-------------------MILD STEEL
 ## 3) PINION-----------------PLASTIC
