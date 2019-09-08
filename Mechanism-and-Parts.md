@@ -1,7 +1,0 @@
-![](https://www.researchgate.net/profile/Moudud_Ahmad2/publication/322357266/figure/fig5/AS:581191423270917@1515578241563/Complete-design-of-an-automatic-whiteboard-cleaner.png)
-
-
-## This system consists of two motors, three guide rails, and three sliders. The construction of mechanical structure is slider 1 and slider 2 are connected by cross guide rails C and is installed on them, can be moved in parallel with the slider 3, power driven provided by two motors A, B. Motor A drives the left and right movement of cross rail beam C and motor B drives the vertical movement of slider 3 (wipe system) to rub the blackboard surface for cleaning by moving the wipe system along the rail C together. The sensor is fitted at right most of the blackboard to sense the right end position and signal passed to return the wipe system along the rail C in
-##  
-## They have explained about rack and pinion mechanism with the application of steering mechanism. This mechanism is used in
-## automobiles to convert the rotation of steering wheels from left to right or right to left. A rack and pinion is generally used to convert the rotational motion into linear motion. Pinion engages teeth on rack. In the steering mechanism the author is trying to tell that the rotational motion applied to pinion will cause rack to slide upto the limit of its travel[
