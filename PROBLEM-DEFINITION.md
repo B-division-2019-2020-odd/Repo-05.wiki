@@ -47,7 +47,7 @@
 |3.|USER FRIENDLY|
 |4.|EASY OPERATING MECHANISM|
 |5.|ECO FRIENDLY| 
-|6.|MAINTENANCE SERVICE
+
 
 
 
@@ -56,13 +56,13 @@
 
 ### Priority among Various objectives it set through a technique called Pair-Wise Comparison Chart(PCC)
 
-|OBJECTIVES|AUTOMATIC|USER FRIENDLY|EASY OPERATING MECHANISM|PORTABLE|
-|--|--|--|--|--|
-|AUTOMATIC|***|1|1|1|
-|USER FRIENDLY|0|***|1|1|
-|EASY OPERATING MECHANISM|0|0|***|1|
-|PORTABLE|0|0|0|***|
-
+|OBJECTIVES|AUTOMATIC|USER FRIENDLY|EASY OPERATING MECHANISM|PORTABLE|ECO FRIENDLY|
+|--|--|--|--|--|--|
+|AUTOMATIC|***|1|1|1|1|
+|USER FRIENDLY|0|***|1|1|0|
+|EASY OPERATING MECHANISM|0|0|***|0|1|
+|PORTABLE|0|0|1|***|1|
+|ECO FRIENDLY|0|1|0|0|***|0|
 
 
 
@@ -74,8 +74,7 @@
 ### 2.User friendly
 ### 3.Portable
 ### 4.Easy operating mechanism
-### 5.Maintenance service
-6.Eco friendly
+### 5.Eco friendly
 
 
 ### Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows:
@@ -83,7 +82,7 @@
 
 ## Problem definition version 1.1
 
-##     **Design an automatic, user friendly white board cleaner , which is portable and has easy operating mechanism.**
+##     **Design an automatic, user friendly white board cleaner , which is portable and has easy operating mechanism and eco friendly.**
 
 
 
@@ -100,7 +99,7 @@
 
 
 ## Problem definition version 1.2:
-   ###  Design an automatic, user friendly white board cleaner, which is portable and has easy operating mechanism and cost of the machine is nearly 4000\-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, and the source of the energy is battery and interaction with the battery is through remote.
+   ###  Design an automatic, user friendly white board cleaner, which is portable and has easy operating mechanism and eco friendly and cost of the machine is nearly 4000\-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, and the source of the energy is battery and interaction with the battery is through remote.
 
 
 
@@ -110,7 +109,7 @@
 ## 1.4 Establish functions
 
 ### 1.Cleaning the white board
-### 2.Recognize the dust on the whiteboard
+### 2.Recognize the ink on the whiteboard
 ### 3.Use of liquid spray
 ### 4.Indication of completion 
 ### 5.Use of different speed levels in cleaning the whiteboard
@@ -121,4 +120,4 @@
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-   Design an automatic, user friendly whiteboard cleaner, which is portable and has easy operating mechanism and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, recognizing the dust on the board, use of liquid spray and indication of completion of work with red light. 
+   Design an automatic, user friendly whiteboard cleaner, which is portable and has easy operating mechanism and eco friendly and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, recognizing the ink on the board, use of liquid spray and indication of completion of work with red light. 
