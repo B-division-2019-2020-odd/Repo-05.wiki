@@ -24,14 +24,13 @@
 |3.|TAKES ONE MIN TO CLEAN THE BOARD|YES||Y||
 |4.|IS IT PORTABLE?|YES|Y|||
 |5.|IS IT EASY TO CARRY?|YES|Y|||
-|6.|WHAT WILL BE THE HEIGHT OF THE MACHINE?|3-4 ft|||Y|
-|7.|IS BATTERY CHARGEABLE?|YES|Y|||
+|6.|WHAT WILL BE THE SIZE OF THE MACHINE?|l=0.3 ft, b=0.2 ft, h=2 ft|||Y|
+|7.|SOURCE OF ENERGY?|BATTERY|||Y|
 |8.|WHAT WILL BE THE COST?|4000/-|||Y|
-|9.|DURATION TO COMPLETE THE PROJECT?|3 MONTHS|||Y|
-|10.|WEIGHT OF THE MACHINE?|2-3 kg|||Y|
-|11.|INTERACTION WITH MACHINE?|REMOTE|||Y|
-|12.|MOVING ACROSS THE BOARD EASILY|YES||Y||
-|13.|INDICATION AFTER COMPLETION OF WORK|RED LIGHT||Y||
+|9.|OPERATING MECHANISM|EASY|Y|||
+|10.|INTERACTION WITH MACHINE?|REMOTE|||Y|
+|11.|MOVING ACROSS THE BOARD EASILY|YES||Y||
+|12.|INDICATION AFTER COMPLETION OF WORK|RED LIGHT||Y||
 
 
 
@@ -46,9 +45,9 @@
 |1.|AUTOMATIC|
 |2.|PORTABLE|
 |3.|USER FRIENDLY|
-|4.|CHARGEABLE BATTERY|
-
-
+|4.|EASY OPERATING MECHANISM|
+|5.|ECO FRIENDLY| 
+|6.|MAINTENANCE SERVICE
 
 
 
@@ -57,11 +56,11 @@
 
 ### Priority among Various objectives it set through a technique called Pair-Wise Comparison Chart(PCC)
 
-|OBJECTIVES|AUTOMATIC|USER FRIENDLY|CHARGEABLE BATTERY|PORTABLE|
+|OBJECTIVES|AUTOMATIC|USER FRIENDLY|EASY OPERATING MECHANISM|PORTABLE|
 |--|--|--|--|--|
 |AUTOMATIC|***|1|1|1|
 |USER FRIENDLY|0|***|1|1|
-|CHARGEABLE BATTERY|0|0|***|1|
+|EASY OPERATING MECHANISM|0|0|***|1|
 |PORTABLE|0|0|0|***|
 
 
@@ -73,12 +72,10 @@
 
 ### 1.Automatic
 ### 2.User friendly
-### 3.Chargeable battery
-### 4.Portable
-
-
-
-
+### 3.Portable
+### 4.Easy operating mechanism
+### 5.Maintenance service
+6.Eco friendly
 
 
 ### Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows:
@@ -86,24 +83,24 @@
 
 ## Problem definition version 1.1
 
-##     **Design a user friendly, automatic white board cleaner , which has chargeable battery and portable.**
+##     **Design an automatic, user friendly white board cleaner , which is portable and has easy operating mechanism.**
 
 
 
 ## **1.3 Identify constraints**
 
 ### 1.cost of the machine nearly 4000\-
-### 2.Height of the machine is 3-4 ft
-### 3.weight of the machine is 2-3 kg
-### 4.Duration to complete the project is 3 months
-
+### 2.size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft
+### 3.source of energy is battery
+### 4.interaction with the machine is through remote
+### 5.Direction of cleaning is from left to right and vice versa
 
 
 
 
 
 ## Problem definition version 1.2:
-   ###  Design a user friendly, automatic white board cleaner, which has chargeable battery and portable and cost of the machine is nearly 4000\-,height of the machine is 3-4 ft, weight of the machine is 2-3 kg and it requires three months to complete.
+   ###  Design an automatic, user friendly white board cleaner, which is portable and has easy operating mechanism and cost of the machine is nearly 4000\-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, and the source of the energy is battery and interaction with the battery is through remote.
 
 
 
@@ -112,10 +109,11 @@
 
 ## 1.4 Establish functions
 
-### 1.Indication of completion
-### 2.Cleaning the white board
-### 3.It takes 1 min to clean the white board
-### 4.It should move easily across the white board
+### 1.Cleaning the white board
+### 2.Recognize the dust on the whiteboard
+### 3.Use of liquid spray
+### 4.Indication of completion 
+### 5.Use of different speed levels in cleaning the whiteboard
 
 
 
@@ -123,4 +121,4 @@
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-   Design a user friendly, automatic whiteboard cleaner, which has chargeable battery and is portable and cost of the machine is nearly 4000/-, height of the machine is 3-4 ft, wight is 2-3 kg and it requires 3 months to complete the project. it shows red light as the indication of completion of work and takes nearly 1 min to clean the board and must move freely across the whiteboard and clean it neatly.
+   Design an automatic, user friendly whiteboard cleaner, which is portable and has easy operating mechanism and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, recognizing the dust on the board, use of liquid spray and indication of completion of work with red light. 
