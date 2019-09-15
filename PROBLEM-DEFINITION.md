@@ -45,7 +45,7 @@
 |1.|AUTOMATIC|
 |2.|PORTABLE|
 |3.|USER FRIENDLY|
-|4.|EASY OPERATING MECHANISM|
+|4.|Rugged|
 
 
 
@@ -56,11 +56,11 @@
 
 ### Priority among Various objectives it set through a technique called Pair-Wise Comparison Chart(PCC)
 
-|OBJECTIVES|AUTOMATIC|USER FRIENDLY|EASY OPERATING MECHANISM|PORTABLE
+|OBJECTIVES|AUTOMATIC|USER FRIENDLY|RUGGED|PORTABLE|
 |--|--|--|--|--|
 |AUTOMATIC|***|1|1|1|
 |USER FRIENDLY|0|***|1|1|
-|EASY OPERATING MECHANISM|0|0|***|0|
+|RUGGED|0|0|***|0|
 |PORTABLE|0|0|1|***|
 
 
@@ -72,7 +72,7 @@
 ### 1.Automatic
 ### 2.User friendly
 ### 3.Portable
-### 4.Easy operating mechanism
+### 4.Rugged
 
 
 
@@ -81,7 +81,7 @@
 
 ## Problem definition version 1.1
 
-##     **Design an automatic, user friendly white board cleaner , which is portable and has easy operating mechanism.**
+##     **Design an automatic, user friendly white board cleaner , which is portable and  Rugged.**
 
 
 
@@ -98,7 +98,7 @@
 
 
 ## Problem definition version 1.2:
-   ###  Design an automatic, user friendly white board cleaner, which is portable and has easy operating mechanism and cost of the machine is nearly 4000\-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, and the source of the energy is battery and interaction with the battery is through remote.
+   ###  Design an automatic, user friendly white board cleaner, which is portable and Rugged and cost of the machine is nearly 4000\-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, and the source of the energy is battery and interaction with the battery is through remote.
 
 
 
@@ -119,4 +119,4 @@
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-   Design an automatic, user friendly whiteboard cleaner, which is portable and has easy operating mechanism and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, recognizing the ink on the board, use of liquid spray and indication of completion of work with red light. 
+   Design an automatic, user friendly whiteboard cleaner, which is portable and Rugged and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, recognizing the ink on the board, use of liquid spray and indication of completion of work with red light. 
