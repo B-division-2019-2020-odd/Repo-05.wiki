@@ -1,8 +1,13 @@
-# PROBLEM DEFINITION:
-      
+PROBLEM DEFINITION:-----
+      In recent years whiteboard has become a crucial element at almost every educational institute. They are large is size for that reason it really is long and tedious method to erase the writings from the board with duster manually. It breaks both professors and students attention. An automatic whiteboard cleaning machine can solve this problem. An automatic whiteboard cleaning machine can reduce time and effort.
             
 
+
+
+
 ## List of Inputs and Outputs of machine
+
+
 
 ||INPUTS|OUTPUTS|
 |--|--|--|
@@ -11,11 +16,19 @@
 |3.|INSTRUCTIONS THROUGH REMOTE|CLEANING WHITEBOARD|
 
 
-## Black Box representation of the model
+
+
+ # Black Box representation of the model
+
+
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture.PNG)
 
-##  List of Functions:
+
+
+ # List of Functions:
+
+
 ### 1.Cleaning the whiteboard
 ### 2.Usage of liquid spray
 ### 3.Interaction through remote
@@ -24,9 +37,17 @@
 
 # Functional Tree
 
+
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%201.PNG)
 
-Glass Box representation of model in terms of requirement with respect to user actions
+
+
+
+ # Glass Box representation of model in terms of requirement with respect to user actions
+
+
+
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%202.PNG)
 
 
 
