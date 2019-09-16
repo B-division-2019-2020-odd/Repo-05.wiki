@@ -90,15 +90,14 @@
 ### 1.cost of the machine nearly 4000\-
 ### 2.size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft
 ### 3.source of energy is battery
-### 4.interaction with the machine is through remote
-### 5.Direction of cleaning is from left to right and vice versa
+
 
 
 
 
 
 ## Problem definition version 1.2:
-   ###  Design an automatic, user friendly white board cleaner, which is portable and Rugged and cost of the machine is nearly 4000\-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, and the source of the energy is battery and interaction with the battery is through remote.
+   ###  Design an automatic, user friendly white board cleaner, which is portable and Rugged and cost of the machine is nearly 4000\-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, and the source of the energy is battery.
 
 
 
@@ -108,15 +107,14 @@
 ## 1.4 Establish functions
 
 ### 1.Cleaning the white board
-### 2.Recognize the ink on the whiteboard
-### 3.Use of liquid spray
-### 4.Indication of completion 
-### 5.Use of different speed levels in cleaning the whiteboard
-
-
+### 2.Use of liquid spray
+### 3.Indication of completion 
+### 4.Use of different speed levels in cleaning the whiteboard
+### 5.interaction with the machine is through remote
+### 6.Direction of cleaning is from left to right and vice versa
 
 
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-   Design an automatic, user friendly whiteboard cleaner, which is portable and Rugged and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, recognizing the ink on the board, use of liquid spray and indication of completion of work with red light. 
+   Design an automatic, user friendly whiteboard cleaner, which is portable and Rugged and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, use of liquid spray and indication of completion of work with red light. 
