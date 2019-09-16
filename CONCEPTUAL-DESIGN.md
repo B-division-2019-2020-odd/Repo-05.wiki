@@ -24,4 +24,18 @@
 
 # Functional Tree
 
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%201.PNG)
+
+Glass Box representation of model in terms of requirement with respect to user actions
+
+
+
+## Morphological Chart
+||FUNCTION|MEAN 1|MEAN 2|MEAN 3|
+|--|--|--|--|--|
+|1.|CLEANING WHITEBOARD|CLOTH|SPONGE|WIPERS|
+|2.|INTERACTION WITH MACHINE|REMOTE|MANUALLY|SWITCH|
+|3.|DIRECTION OF CLEANING|LEFT TO RIGHT|TOP TOP TO BOTTOM|RANDOMLY|
+|4.|INDICATION OF COMPLETION|RED LIGHT|BLUE LIGHT|BUZZER|
+
 
