@@ -1,5 +1,5 @@
 PROBLEM DEFINITION:-----
-      In recent years whiteboard has become a crucial element at almost every educational institute. They are large is size for that reason it really is long and tedious method to erase the writings from the board with duster manually. It breaks both professors and students attention. An automatic whiteboard cleaning machine can solve this problem. An automatic whiteboard cleaning machine can reduce time and effort.
+     Design an automatic user friendly white board cleaner, which is portable and rugged and cost of the machine is nearly 4,000/-,size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of energy is battery and interaction with machine is through remote.cleaning the white board, use of liquid spray and indication of completion of work with red light. 
             
 
 
