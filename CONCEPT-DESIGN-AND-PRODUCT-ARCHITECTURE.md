@@ -57,6 +57,10 @@
 ||PORTABILITY|-5|USE OF ATTACHED ROLLERS|
 
 
+# CLUSTERING OF SUB-FUNCTIONS AND FUNCTIONS INTO SUB SYSTEM IN GLASS BOX/FUNCTION TREE
+# ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%205.PNG)
+
+
 ||Sub systems|
 |--|--|
 |1| User input|
@@ -64,14 +68,14 @@
 |3| Working|
 |4| output|
 
-System interaction details
+# System interaction details
 
-Material interaction: solids, liquids, and gases that flow from one subsystem to next.
-Energy interaction: energy that must be transmitted or shielded between subsystems.
-Data interactions: signals (tactile, acoustic, electrical, visual, etc.) that must be processed from one subsystem to next.
-Spatial interactions: geometrical  dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
+## Material interaction: solids, liquids, and gases that flow from one subsystem to next.
+## Energy interaction: energy that must be transmitted or shielded between subsystems.
+## Data interactions: signals (tactile, acoustic, electrical, visual, etc.) that must be processed from one subsystem to next.
+## Spatial interactions: geometrical  dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
- User input
+#  User input
 
 |Interactions|authentication|working|output|
 |--|--|--|--|
@@ -81,9 +85,9 @@ Spatial interactions: geometrical  dimensions, degrees of freedom, tolerances an
 |Spatial interactions|yes| yes| yes|  
 
 
-There is energy interaction with all other sub systems (transmission of power). Data from user input is transferred to authentication system  and the output system. There is material interaction with the working sub system, the liquid filled in the container is used by the spray. Spatial interaction exists between all sub systems.
+## There is energy interaction with all other sub systems (transmission of power). Data from user input is transferred to authentication system  and the output system. There is material interaction with the working sub system, the liquid filled in the container is used by the spray. Spatial interaction exists between all sub systems.
 
- Authentication
+#  Authentication
 
 |interactions|user input|working|output|
 |--|--|--|--|
@@ -93,10 +97,10 @@ There is energy interaction with all other sub systems (transmission of power). 
 |Spatial interactions|yes|yes|yes|  
 
 
-The system is data interactive with user input system and the working system. Material interactions do not exist with any systems. All sub systems are spatially interactive.
+## The system is data interactive with user input system and the working system. Material interactions do not exist with any systems. All sub systems are spatially interactive.
 
 
- Working
+#  Working
 
 |interactions|user input|authentication|output|
 |--|--|--|--|
@@ -107,10 +111,10 @@ The system is data interactive with user input system and the working system. Ma
 
 
 
-Energy interaction exists with only the user input. Data interactions exist with all other subsystems for better functioning of the model. There is material interaction with the user input sub system.                                            Spatial interaction exists with all other sub systems. 
+## Energy interaction exists with only the user input. Data interactions exist with all other subsystems for better functioning of the model. There is material interaction with the user input sub system.                                            Spatial interaction exists with all other sub systems. 
 
 
- Output
+#  Output
 
 |interactions|user input|authentication|working|
 |--|--|--|--| 
@@ -121,6 +125,6 @@ Energy interaction exists with only the user input. Data interactions exist with
 
 
 
-The output sub system does not have energy interaction with other sub systems however data interactions exist with user input and the working sub system. Material interactions do not exist. Spatial interaction exist with all other sub systems.
+## The output sub system does not have energy interaction with other sub systems however data interactions exist with user input and the working sub system. Material interactions do not exist. Spatial interaction exist with all other sub systems.
 
 
