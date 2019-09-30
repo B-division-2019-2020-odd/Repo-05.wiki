@@ -66,5 +66,5 @@ https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/New%20Doc%202019
 ## DESIGN 4
 https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/New%20Doc%202019-09-30%2016.16.11_2.jpg
 ## DESIGN 5
-
+https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/New%20Doc%202019-09-30%2016.16.11_1.jpg
 
