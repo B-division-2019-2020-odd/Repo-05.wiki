@@ -22,9 +22,7 @@ PROBLEM DEFINITION:-----
 
 
 
-![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2013.PNG)
- # List of Functions:
-
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2014.PNG)
 
 ### 1.Cleaning the whiteboard
 ### 2.Usage of liquid spray
