@@ -46,7 +46,7 @@
 ||PORTABILITY|-5|USE OF ATTACHED ROLLERS|
 
 # SELECTED DESIGN
-https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/New%20Doc%202019-09-30%2016.59.34_1.jpg
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/New%20Doc%202019-09-30%2016.59.34_1.jpg)
 # CLUSTERING OF SUB-FUNCTIONS AND FUNCTIONS INTO SUB SYSTEM IN GLASS BOX/FUNCTION TREE
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2011.PNG)
 
