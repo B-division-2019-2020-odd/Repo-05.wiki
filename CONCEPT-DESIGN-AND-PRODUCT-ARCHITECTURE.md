@@ -5,7 +5,7 @@
 # DESIGN 3
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2010.jpg)
 # DESIGN 4
-![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2010.jpg)
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%208.jpg)
 # DESIGN 5
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%209.jpg)
 
