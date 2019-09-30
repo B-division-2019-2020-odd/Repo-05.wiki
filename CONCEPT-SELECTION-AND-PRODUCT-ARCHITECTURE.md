@@ -51,7 +51,7 @@
 # SELECTED DESIGN
 
 # CLUSTERING OF SUB-FUNCTIONS AND FUNCTIONS INTO SUB SYSTEM IN GLASS BOX/FUNCTION TREE
-# ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%205.PNG)
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2011.PNG)
 
 
 ||Sub systems|
@@ -119,5 +119,6 @@
 
 
 ## The output sub system does not have energy interaction with other sub systems however data interactions exist with user input and the working sub system. Material interactions do not exist. Spatial interaction exist with all other sub systems.
+
 
 
