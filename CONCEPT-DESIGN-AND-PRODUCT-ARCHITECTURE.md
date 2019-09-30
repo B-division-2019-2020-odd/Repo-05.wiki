@@ -3,7 +3,8 @@
 DESIGN 2 
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%207.jpg)
 
-DESIGN 3
+DESIGN 4
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%208.jpg)
 ## BELOW ARE THE IDENTIFIED AND PRIORITISED OBJECTIVES
 
 ### 1)AUTOMATIC
