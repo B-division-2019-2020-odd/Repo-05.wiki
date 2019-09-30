@@ -33,8 +33,7 @@ PROBLEM DEFINITION:-----
 # Functional Tree
 
 
-![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%201.PNG)
-
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2015.PNG)
 
 
 
