@@ -30,7 +30,7 @@ PROBLEM DEFINITION:-----
 ### 1.Cleaning the whiteboard
 ### 2.Usage of liquid spray
 ### 3.Interaction through remote
-### 4.Direction of cleaning from left to right 
+### 4.Indication of completion
 
 
 # Functional Tree
@@ -54,7 +54,6 @@ PROBLEM DEFINITION:-----
 |--|--|--|--|--|
 |1.|CLEANING WHITEBOARD|CLOTH|SPONGE|WIPERS|
 |2.|INTERACTION WITH MACHINE|REMOTE|MANUALLY|SWITCH|
-|3.|DIRECTION OF CLEANING|LEFT TO RIGHT|TOP TOP TO BOTTOM|RANDOMLY|
 |4.|INDICATION OF COMPLETION|RED LIGHT|BLUE LIGHT|BUZZER|
 |5.|USE OF LIQUID SPRAY|SYRINGE|NOSSEL SPRAY|
 
