@@ -22,8 +22,7 @@ PROBLEM DEFINITION:-----
 
 
 
-![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%203.PNG)
-
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2013.PNG)
  # List of Functions:
 
 
