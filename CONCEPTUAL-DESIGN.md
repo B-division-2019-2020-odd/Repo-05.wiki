@@ -63,6 +63,6 @@ PROBLEM DEFINITION:-----
 ## DESIGN 3
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/q.jpg)
 ## DESIGN 4
-![]()
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/r.jpg)
 ## DESIGN 5
 ![]()
