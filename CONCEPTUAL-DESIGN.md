@@ -65,4 +65,4 @@ PROBLEM DEFINITION:-----
 ## DESIGN 4
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/r.jpg)
 ## DESIGN 5
-![]()
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/s.jpg)
