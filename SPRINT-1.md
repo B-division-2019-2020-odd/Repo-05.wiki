@@ -21,3 +21,6 @@ void loop() {
 
 }
 # SUB SYSTEM PHOTO
+# FUNCTIONALITY TEST PLAN
+Functions Planned inputs Test Procedure
+bluetooth run dc motor    using serial.begin
