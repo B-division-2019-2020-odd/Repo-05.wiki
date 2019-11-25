@@ -23,3 +23,4 @@
 
 # Sub system Photo
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2017.PNG)
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2018.PNG)
