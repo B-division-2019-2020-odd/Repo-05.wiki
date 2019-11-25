@@ -22,3 +22,4 @@
 ## Spatial interaction – The linkage of wooden sticks and DC motor are interconnected through nylon rod, box made of acrylic, washers, nuts and bolts. 
 
 # Sub system Photo
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2017.PNG)
