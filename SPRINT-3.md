@@ -27,3 +27,6 @@ digitalWrite(1,HIGH);
 digitalWrite(1,HIGH);
 delay(1000);
 }
+
+**Sub system photo**
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/IMG-20191125-WA0008.jpg)
