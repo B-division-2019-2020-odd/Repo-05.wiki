@@ -19,6 +19,7 @@ Controlling LED using Arduino relay module . Connect the 5V and the ground of th
 Connect the pin 13 of Arduino to the common of relay module and the normally open (NO) of the relay module to the positive pin of the LED. Connect the other pin of LED to the ground of Arduino.
 
 ****Program-****
+
  void setup()
 {
 pinMode(1, OUTPUT);
@@ -35,5 +36,5 @@ digitalWrite(1,HIGH);
 delay(1000);
 }
 
-****Sub system photo***
+***Sub system photo***
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/IMG-20191125-WA0008.jpg)
