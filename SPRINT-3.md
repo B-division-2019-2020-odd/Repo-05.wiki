@@ -42,3 +42,45 @@ delay(1000);
 # Functionality Test Plan
 
 |Funcions|planned inputs|test procedure|
+
+Functions	Planned Inputs	Test procedure	Expected Output	Pass/Fail
+
+
+
+
+MIT App Inventor	
+
+
+
+Create an app  	
+Test the app through Bluetooth which is connected to HC05	
+Movement of the wiper stops when the button is pressed
+
+ 
+
+
+	
+
+
+
+Pass
+
+
+
+
+
+LED blinking	 
+
+Blinking of LED light by  connecting relay to the Arduino	
+
+
+
+Program is uploaded in Arduino 	
+
+Indication of completion	
+
+
+
+Pass
+
+
