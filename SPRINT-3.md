@@ -43,7 +43,7 @@ delay(1000);
 # Functionality Test Plan
 
 |Funcions|planned inputs|test procedure|
-![]https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Screenshot%20(8).png
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Screenshot%20(8).png)
 
 
 
