@@ -15,41 +15,46 @@
 
 
 
-## Interaction aspect Details -    
+#  Interaction aspect Details -    
   
-## Data interaction - data is sent and received between Bluetooth module and aurdino.
+## Data interaction -
+ Data is sent and received between Bluetooth module and aurdino.
 
-## Energy interaction - Power is supplied to motor  by 5V adaptor and external voltage by relay.
+## Energy interaction -
+ Power is supplied to motor  by 5V adaptor and external voltage by relay.
 
-## Spatial interaction – The linkage of wooden sticks and DC motor are interconnected through nylon rod, box made of acrylic, washers, nuts and bolts. 
+## Spatial interaction –
+ The linkage of wooden sticks and DC motor are interconnected through nylon rod, box made of acrylic, washers, nuts and bolts. 
 
 
 # Program
 void setup() 
 {
- Serial.begin(9600);
- pinMode(2,OUTPUT);
- pinMode(3,OUTPUT);// put your setup code here, to run once:
+ Serial.begin(9600);  
+  pinMode(2,OUTPUT); 
+  pinMode(3,OUTPUT);// put your setup code here, to run once:
 
-}
+ }
 
-void loop() {
-  char data;
-  data=Serial.read();
- 
-  if(data=='1')
-  {
-digitalWrite(2,HIGH);
-digitalWrite(3,LOW);  
-//delay(1000);
-}
-else if(data=='0')
-{
-digitalWrite(2,LOW);
-digitalWrite(3,LOW);
-//delay(1000);
-}
-}
+
+ void loop() {
+   char data;
+    data=Serial.read();
+   
+   if(data=='1')
+   {
+    digitalWrite(2,HIGH);
+    digitalWrite(3,LOW);  
+
+   }
+   else if(data=='0')
+   {
+    digitalWrite(2,LOW);
+    digitalWrite(3,LOW);
+
+   }
+   }
+
 # Sub system Photo
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/IMG-20191209-WA0007%5B1%5D.jpg)
