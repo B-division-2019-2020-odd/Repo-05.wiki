@@ -1,10 +1,9 @@
-bill of materials
-BILL OF MATERIALS 
+# BILL OF MATERIALS 
 
 
 |Sl no|	Part name|	Materials with which the pare is made up of|	Description about part|	Quantity required--	|Fabrication|
 |--|--|--|--|--|--|
-|1|	Microcontroller|	Aurdino mega|	Mega 2560 |	|1|
+|1|	Microcontroller|	Aurdino mega|	Mega 2560 |	1||
 |--|--|--|--|--|--|--|	
 |2|	DC Motor|		|12V,| 	1|	|soldring|
 |--|--|--|--|--|--|
