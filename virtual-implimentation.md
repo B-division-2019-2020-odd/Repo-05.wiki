@@ -4,6 +4,7 @@
 3. Output
 
 # 3D model
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/board%20wiper.PNG)
 
 # BILL OF MATERIALS 
 |Sl no|	Part name|Materials with which the pare is made up of|Description about part|Quantity require|Fabrication|
