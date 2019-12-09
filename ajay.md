@@ -1,3 +1,0 @@
-![image](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.bvb.edu%2Fimages%2Fbvbcet%2520main%2520building.jpg%3Fcrc%3D4078845252&imgrefurl=https%3A%2F%2Fwww.bvb.edu%2F&docid=tIFUhm--fP7yRM&tbnid=gv8CPu9VB_xpaM%3A&vet=10ahUKEwjk2KiRo6DkAhXc73MBHeE7Bk0QMwhmKAEwAQ..i&w=1000&h=298&bih=722&biw=1039&q=bvb%20college&ved=0ahUKEwjk2KiRo6DkAhXc73MBHeE7Bk0QMwhmKAEwAQ&iact=mrc&uact=8)
-
-[college](www.kletech.ac.in)
