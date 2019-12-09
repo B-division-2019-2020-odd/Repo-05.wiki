@@ -1,16 +1,18 @@
-# Sub System -
-### Working
+#  Sub System
+###  Working
 
 
-## Fabrication Plan - 
+#  Fabrication Plan -
 
-### Wooden linkage made with wooden sticks
+ ### Linkage made with foam sheet 
 ### Nylon rod attached to motor 
 ### Wiper made with foam sheet and sponge 
 ### Reels made of aluminium
+### Rack and pinion used as pathway and wheels
 ### Box made with acrylic 
-### Wooden sticks, reels, box, nylon rod and foam sheet are drilled
-### Wheels attached to the wiper with nails
+### Foam sticks, reels, box, nylon rod and foam sheet are drilled
+### Wheels attached to wiper 
+
 
 
 ## Interaction aspect Details -    
@@ -22,10 +24,11 @@
 ## Spatial interaction – The linkage of wooden sticks and DC motor are interconnected through nylon rod, box made of acrylic, washers, nuts and bolts. 
 
 # Sub system Photo
-![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2017.PNG)
-![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Capture%2018.PNG)
-
 
 # Functionality Test Plan
 
-|Funcions|planned inputs|test procedure|
+|Funcions|planned inputs|test procedure|Expected output| Pass/Fail|
+|--|--|--|--|--|
+|DC motor |  Motor must run in one direction |  Criss cross links attached to motor must have free motion with the connected link  | Wiper must have both forward and backward movement |  Pass|
+|Scissor lift mechanism  |   Links made of foam must be tightly attached to DC motor with nuts and bolts|    The links must have free forward and backward movement |    Wiper tightly connected with link must free move forward and backward |  Pass|
+|Rack and Pinion |    Rack attached to the pathway of wiper and pinion as wheels |   Pinion must be tightly attached with rack and connected to the wiper with bolt|    the wiper must have a free motion on the board and must not stuck or slip |    Pass|
