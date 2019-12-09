@@ -3,6 +3,8 @@
 2. Working
 3. Output
 
+# 3D model
+
 # BILL OF MATERIALS 
 |Sl no|	Part name|Materials with which the pare is made up of|Description about part|Quantity require|Fabrication|
 |--|--|--|--|--|--|
