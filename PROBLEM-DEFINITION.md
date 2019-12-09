@@ -104,14 +104,13 @@
 ## 1.4 Establish functions
 
 ### 1.Cleaning the white board
-### 2.Use of liquid spray
-### 3.Indication of completion 
-### 4.Use of different speed levels in cleaning the whiteboard
-### 5.interaction with the machine is through remote
-### 6.Direction of cleaning is from left to right and vice versa
+### 2.Indication of completion 
+### 3.Use of different speed levels in cleaning the whiteboard
+### 4.interaction with the machine is through remote
+### 5.Direction of cleaning is from left to right and vice versa
 
 
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
-   Design an automatic, user friendly whiteboard cleaner, which is portable and Rugged and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard, use of liquid spray and indication of completion of work with red light. 
+   Design an automatic, user friendly whiteboard cleaner, which is portable and Rugged and cost of the machine is nearly 4000/-, size of the machine is l=0.3 ft, b=0.2 ft, h=2 ft, source of the energy is battery and the interaction with machine is through remote.Cleaning the whiteboard and indication of completion of work with red light. 
