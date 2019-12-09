@@ -1,6 +1,9 @@
+# Sub Systems
+1. User input
+2. Working
+3. Output
+
 # BILL OF MATERIALS 
-
-
 |Sl no|	Part name|Materials with which the pare is made up of|Description about part|Quantity require|Fabrication|
 |--|--|--|--|--|--|
 |1|Micro-controller|Aurdino mega|Mega 2560 |1||
@@ -18,6 +21,9 @@
 |13|Aluminnium angle||68  cm||cutting|
 
 
-# CIRCUIT DIAGRAM-
+# Electronic  CIRCUIT DIAGRAM-
 ![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/Screenshot%20(29).png)
 
+
+# Flow chart
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/FFlow%20chart.PNG)
