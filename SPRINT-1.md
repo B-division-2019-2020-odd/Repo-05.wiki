@@ -15,12 +15,16 @@ void loop() {
  char data;
  data=Serial.read();
  if (data=='1')
- digitalWrite(13,HIGH);
+
+
  else (data=='o');
- digitalWrite(13,LOW);// put your main code here, to run repeatedly:
+ 
 
 }
 # SUB SYSTEM PHOTO
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/IMG_20191124_123027.jpg)
 # FUNCTIONALITY TEST PLAN
-Functions Planned inputs Test Procedure
-bluetooth run dc motor    using serial.begin and if else cases in program
+|Functions| Planned inputs |Test Procedure|expected output|pass/fail|
+|--|--|--|--|--|
+|bluetooth| run dc motor  |  using serial.begin and if else cases in program|if (data==1) dc motor runs|pass|
+
