@@ -14,6 +14,7 @@ pinMode(13,OUTPUT);  // put your setup code here, to run once:
 void loop() {
  char data;
  data=Serial.read();
+
  if (data=='1')
 
 
