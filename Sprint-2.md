@@ -25,6 +25,8 @@
 
 # Sub system Photo
 
+![](https://github.com/B-division-2019-2020-odd/Repo-05/blob/master/IMG-20191209-WA0007%5B1%5D.jpg)
+
 # Functionality Test Plan
 
 |Funcions|planned inputs|test procedure|Expected output| Pass/Fail|
